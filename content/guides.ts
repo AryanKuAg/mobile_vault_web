@@ -314,7 +314,7 @@ In Photos, swipe up on the image, tap **Adjust** next to the location, then **No
 
 ## Remove location when sharing
 
-In the share sheet, tap **Options** at the top and switch off **Location**. This only affects that share. The original keeps its location.
+In the share sheet, tap **Options** at the top and switch off **Location**. This only affects that share. The original keeps its location. If the site you're sharing to rejects HEIC photos, see [HEIC vs JPEG on iPhone](/blog/heic-vs-jpeg-iphone).
 
 ## Stop saving location from now on
 

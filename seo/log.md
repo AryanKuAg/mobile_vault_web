@@ -2,6 +2,10 @@
 
 Newest first, one line per change: the date, what kind of change, the page, what prompted it, and why. Runs read this so they don't repeat a topic or refresh the same page twice within 14 days.
 
+## 2026-12-13
+
+- 2026-12-13 | new | /blog/heic-vs-jpeg-iphone | backlog: "heic vs jpeg" | Search Console key could not read privateroll.app (it only reads another property), so next backlog item; covers the camera format setting, Windows extensions, automatic conversion and converting safely, linked from the image-converter tool page
+
 ## 2026-11-02
 
 - 2026-11-02 | new | /blog/airdrop-contacts-only-vs-everyone | backlog: "airdrop contacts only vs everyone" | No Search Console data yet (4 impressions in 28 days); next backlog item, covers the two settings, the 10-minute revert, why Contacts Only finds no one, AirDrop codes, linked from the show-one-photo scenario
