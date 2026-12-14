@@ -12,7 +12,7 @@ When Search Console has nothing better (rule 3 in `seo/ROUTINE.md`), the daily r
 - [x] **Safety Check on iPhone: what it does and when to use it** "safety check iphone", "settings" · Security · link /scenarios/controlling-relationship-phone-safety (careful: safety topic)
 - [x] **AirDrop "Contacts Only" vs "Everyone for 10 Minutes"** "airdrop contacts only vs everyone", "meaning" · Explainer
 - [x] **HEIC vs JPEG on iPhone: which to keep, and when to convert** "heic vs jpeg quality", "which is better" · Explainer · link /tools/image-converter
-- [ ] **Are photo vault apps safe? How to tell before you trust one** "photo vault app recovery", "photo vault app reddit" · Security · link /guides/spot-a-weak-calculator-vault
+- [x] **Are photo vault apps safe? How to tell before you trust one** "photo vault app recovery", "photo vault app reddit" · Security · link /guides/spot-a-weak-calculator-vault
 - [ ] **What a decoy vault is, and when it helps** "decoy vault", "plausible deniability app" · Explainer · link /features/decoy-vaults
 - [ ] **Duress passwords and panic PINs, explained** "duress password", "panic pin" · Explainer · link /features/duress-vault
 - [ ] **How to make a strong iPhone passcode** "custom alphanumeric code", "6 digit vs 4 digit passcode" · Security · link /guides/pattern-vs-pin-vs-face-id

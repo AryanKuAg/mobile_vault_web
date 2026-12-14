@@ -2,6 +2,10 @@
 
 Newest first, one line per change: the date, what kind of change, the page, what prompted it, and why. Runs read this so they don't repeat a topic or refresh the same page twice within 14 days.
 
+## 2026-12-14
+
+- 2026-12-14 | new | /blog/are-photo-vault-apps-safe | backlog: "are photo vault apps safe" | Search Console key still can't read privateroll.app (it only reads another property), so next backlog item; covers the Casing the Vault findings (Android), five checks, privacy labels as self-reported, iCloud Backup, linked from the weak-calculator-vault guide
+
 ## 2026-12-13
 
 - 2026-12-13 | new | /blog/heic-vs-jpeg-iphone | backlog: "heic vs jpeg" | Search Console key could not read privateroll.app (it only reads another property), so next backlog item; covers the camera format setting, Windows extensions, automatic conversion and converting safely, linked from the image-converter tool page

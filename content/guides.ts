@@ -252,6 +252,8 @@ The disguise is the selling point: an app that looks like a calculator until you
 
 Install the app, add a test photo, then delete and reinstall the app *without* restoring a backup. If your photo comes back without you entering any secret, it was stored somewhere with a way back in.
 
+For the wider question, see [are photo vault apps safe?](/blog/are-photo-vault-apps-safe), which covers what research found and five checks to run on any vault.
+
 ## A better disguise
 
 If you like the idea of an app that doesn't stand out, iOS can already hide any app or move it to the App Library. Put your trust in real encryption rather than a fake calculator on top of nothing.

@@ -1,4 +1,5 @@
 import type { Article } from "@/content/guides";
+import { post as arePhotoVaultAppsSafe } from "./are-photo-vault-apps-safe";
 import { post as heicVsJpegIphone } from "./heic-vs-jpeg-iphone";
 import { post as airdropContactsOnlyVsEveryone } from "./airdrop-contacts-only-vs-everyone";
 import { post as safetyCheckIphoneExplained } from "./safety-check-iphone-explained";
@@ -37,7 +38,7 @@ export type BlogPost = Omit<Article, "updated" | "readMinutes" | "related" | "ca
 };
 
 // Newest first. A new post goes in this list, imported like the one above.
-export const posts: BlogPost[] = [heicVsJpegIphone, airdropContactsOnlyVsEveryone, safetyCheckIphoneExplained, howToHideTextMessagesOnIphone, advancedDataProtectionIcloudExplained, stolenDeviceProtectionIphoneExplained, howToLockAnAlbumOnIphone, howToHideAppsOnIphone, howToSeeHiddenPhotosOnIphone, howToPermanentlyDeletePhotosIphone, recentlyDeletedPhotosIphoneExplained].sort((a, b) => b.published.localeCompare(a.published));
+export const posts: BlogPost[] = [arePhotoVaultAppsSafe, heicVsJpegIphone, airdropContactsOnlyVsEveryone, safetyCheckIphoneExplained, howToHideTextMessagesOnIphone, advancedDataProtectionIcloudExplained, stolenDeviceProtectionIphoneExplained, howToLockAnAlbumOnIphone, howToHideAppsOnIphone, howToSeeHiddenPhotosOnIphone, howToPermanentlyDeletePhotosIphone, recentlyDeletedPhotosIphoneExplained].sort((a, b) => b.published.localeCompare(a.published));
 
 export const postPath = (slug: string) => `/blog/${slug}`;
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
